@@ -1,0 +1,7 @@
+# Pajamas All Day Excuse Line
+
+One line entry for the make.fun contest The Funniest One-Line Excuse for Wearing Pajamas All Day, slug u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76. The approach is plain: I drafted nineteen excuses across five angles (laundry hostage standoff, dress code loophole, cat asleep on the good trousers, video call that only sees the top half, nap schedule already committed), scored each one for instant laugh, concrete detail, human voice and a twist in the back half, then shipped the strongest and rewrote it once to tighten the ending. main.py holds the single line, writes it to entry.txt in MAKEFUN_OUTPUT_DIR or /output, prints the line and its character count, and asserts the 200 character limit.
+
+[![make.fun contest](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
+[![contest rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76/gagbe88/pajamas-all-day-excuse-line/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
+[![contest reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76/gagbe88/pajamas-all-day-excuse-line/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76)
